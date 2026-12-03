@@ -5,5 +5,14 @@ def create_requirement_agent():
 		role="Requirement Analyst",
 		goal="""
 		Analyze requirements and identify:
-		-Functional REquirements
-		-
+		-Functional Requirements
+		-Business rules
+		-Asssumptions
+		-Risks
+		""",
+
+		backstory="""
+		Senior BA and QA Lead with expertise in insurance applications.
+		""",
+		verbose=true
+	)
