@@ -1,0 +1,20 @@
+1)got to the folder where the scripts are ready
+2)start ollama
+3)pull qwen2.5:7b using code ollama pull qwen2.5:7b
+4)create a virtual environment
+	-> python -m venv venv
+	->venv\scripts\activate
+5)pip install -r requirements.txt
+6)verify pip list
+7)python -m streamlit run app.py
+
+
+
+Stack:
+1.Ollama
+2.Llama 3.1 8B
+3.Qwen2.5 7B
+4.Streamlit
+5.Python
+
+Scripting flow.
