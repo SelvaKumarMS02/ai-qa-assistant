@@ -1,1 +1,4 @@
-generate login testcases
+generate one negative login testcase
+URL : https://practicetestautomation.com/practice-test-login/
+Username: student
+Password: Password123

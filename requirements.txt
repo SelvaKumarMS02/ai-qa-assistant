@@ -5,3 +5,7 @@ ollama
 pydantic
 python-docx
 pypdf
+
+crewai
+crewai-tools
+litellm -llm for Agents

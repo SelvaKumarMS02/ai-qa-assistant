@@ -1,4 +1,5 @@
 from crewai import Agent
+from llm_config import llm
 
 def create_requirement_agent():
 	return Agent(
@@ -14,5 +15,5 @@ def create_requirement_agent():
 		backstory="""
 		Senior BA and QA Lead with expertise in insurance applications.
 		""",
-		verbose=true
+		verbose=True
 	)

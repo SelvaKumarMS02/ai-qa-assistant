@@ -1,4 +1,5 @@
 import streamlit as st
+from llm_config import llm
 from generator import generate_testcases
 from utils import generate_requirement_id
 from exporter import export_testcases
@@ -7,6 +8,9 @@ from document_parser import (
 	read_pdf,
 	read_txt
 )
+
+#importing Crew
+from crews.qa_crew import run_qa_crew
 
 
 
@@ -48,14 +52,20 @@ st.text_area(
 )
 
 if st.button("Generate"):
-	req_id = generate_requirement_id()
-	result = generate_testcases(
-			requirement,
-			req_id
-		)
-	st.success(f"Requirement ID: {req_id}")
-	st.json(result)
-	excel_file = export_testcases(result)
+	#req_id = generate_requirement_id()
+	#result = generate_testcases(
+	#		requirement,
+	#		req_id
+	#	)
+	#st.success(f"Requirement ID: {req_id}")
+	#st.json(result)
+	#excel_file = export_testcases(result)
+	
+	#Playwright Block
+	result = run_qa_crew(requirement)
+	
+	st.write(result)	
+	#End of Playwright Block
 
 
 
@@ -67,3 +77,5 @@ if st.button("Generate"):
 		file_name = excel_file,
 		mime="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
 	  )
+
+	
